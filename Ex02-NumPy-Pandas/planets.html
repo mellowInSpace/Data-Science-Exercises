@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>The Planets of the Solar System</title>
+</head>
+<body>
+    <h1 id="title">The Planets of the Solar System</h1>
+
+    <p class="intro">A small, fixed snapshot of planetary data, laid out like a
+       Wikipedia table so you can practise scraping it. Values are approximate
+       (NASA planetary fact sheet).</p>
+
+    <!-- This is the table we will scrape. It mimics a Wikipedia "wikitable":
+         every body row starts with a <th> holding the name, then <td> data cells. -->
+    <table class="wikitable" id="planets">
+        <tr>
+            <th>Planet</th>
+            <th>Diameter (km)</th>
+            <th>Mass (10^24 kg)</th>
+            <th>Moons</th>
+            <th>Distance from Sun (AU)</th>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Mercury">Mercury</a></b></th>
+            <td>4879</td>
+            <td>0.330</td>
+            <td>0</td>
+            <td>0.39</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Venus">Venus</a></b></th>
+            <td>12104</td>
+            <td>4.87</td>
+            <td>0</td>
+            <td>0.72</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Earth">Earth</a></b><sup class="reference">[1]</sup></th>
+            <td>12756</td>
+            <td>5.97</td>
+            <td>1</td>
+            <td>1.00</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Mars">Mars</a></b></th>
+            <td>6792</td>
+            <td>0.642</td>
+            <td>2</td>
+            <td>1.52</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Jupiter">Jupiter</a></b></th>
+            <td>142984</td>
+            <td>1898</td>
+            <td>95</td>
+            <td>5.20</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Saturn">Saturn</a></b></th>
+            <td>120536</td>
+            <td>568</td>
+            <td>146</td>
+            <td>9.58</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Uranus">Uranus</a></b></th>
+            <td>51118</td>
+            <td>86.8</td>
+            <td>28</td>
+            <td>19.20</td>
+        </tr>
+        <tr>
+            <th><b><a href="/wiki/Neptune">Neptune</a></b></th>
+            <td>49528</td>
+            <td>102</td>
+            <td>16</td>
+            <td>30.05</td>
+        </tr>
+    </table>
+</body>
+</html>

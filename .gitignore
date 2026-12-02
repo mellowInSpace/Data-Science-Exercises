@@ -1,0 +1,14 @@
+# Separate course project — its own repo, never upload here
+Data-Science-Project/
+
+# Private (keep on disk, never upload)
+Ex02-NumPy-Pandas/learning-lab.ipynb
+
+# Virtual environments
+.venv/
+
+# Jupyter / Python / editor cruft
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+.DS_Store
